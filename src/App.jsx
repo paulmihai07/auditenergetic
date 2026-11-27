@@ -177,10 +177,10 @@ export default function AuditorEnergetic() {
 
   return (
     <div className="ae">
-             <title>eAudit – Audit energetic și certificat energetic locuințe</title>
+      <title>Certificat energetic Iași, Bacău, Vaslui | eAudit</title>
       <meta
         name="description"
-        content="Audit energetic și certificat energetic pentru locuințe, necesar la vânzare, închiriere sau recepție. Solicită o ofertă."
+        content="Audit energetic și certificat energetic pentru locuințe în Iași, Bacău și Vaslui, necesar la vânzare, închiriere sau recepție. Cere o ofertă."
       />
       <style>{CSS}</style>
 
