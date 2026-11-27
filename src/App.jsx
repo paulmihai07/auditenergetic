@@ -10,7 +10,7 @@ import { useState } from "react";
 const CONTACT = {
   nume: "Iovu Irina",
   grad: "[I]",
-  oras: "[IASI / BACAU / VASLUI]",
+  oras: "IASI / BACAU / VASLUI",
   telefon: "0773 395 635",
   telefonHref: "+40773395635",
   email: "irastructurehub@gmail.com",
@@ -67,18 +67,18 @@ const PASI = [
 const TESTIMONIALE = [
   {
     text: "Am avut nevoie de certificat în câteva zile pentru vânzare. Totul a fost explicat clar, iar actele au fost gata la timp.",
-    nume: "[Popescu Ioan]",
-    rol: "Proprietar apartament, [Iasi]",
+    nume: "Popescu Ioan",
+    rol: "Proprietar apartament, Iasi",
   },
   {
     text: "Pe lângă certificat, am primit recomandări concrete pentru izolație. Am știut exact de unde să începem renovarea.",
-    nume: "[Grigore Stefan]",
-    rol: "Proprietar casă, [Vaslui]",
+    nume: "Grigore Stefan",
+    rol: "Proprietar casă, Vaslui",
   },
   {
     text: "Profesionist și punctual. Ne-a ajutat cu CPE pentru mai multe spații comerciale, fără întârzieri.",
-    nume: "[Busuioc Mihai]",
-    rol: "Administrator firmă, [Bacau]",
+    nume: "Busuioc Mihai",
+    rol: "Administrator firmă, Bacau",
   },
 ];
 
