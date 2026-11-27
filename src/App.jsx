@@ -177,6 +177,11 @@ export default function AuditorEnergetic() {
 
   return (
     <div className="ae">
+             <title>eAudit – Audit energetic și certificat energetic locuințe</title>
+      <meta
+        name="description"
+        content="Audit energetic și certificat energetic pentru locuințe, necesar la vânzare, închiriere sau recepție. Solicită o ofertă."
+      />
       <style>{CSS}</style>
 
       <header className="ae-wrap ae-header">
