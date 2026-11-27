@@ -8,13 +8,13 @@ import { useState } from "react";
 ------------------------------------------------------------------- */
 
 const CONTACT = {
-  nume: "[NUME PRENUME]",
-  grad: "[I/II]",
-  oras: "[ORAȘ / JUDEȚ]",
-  telefon: "[07XX XXX XXX]",
-  telefonHref: "+40000000000",
-  email: "[email@domeniu.ro]",
-  program: "[L–V, 09:00–18:00]",
+  nume: "Iovu Irina",
+  grad: "[I]",
+  oras: "[IASI / BACAU / VASLUI]",
+  telefon: "0773 395 635",
+  telefonHref: "+40773395635",
+  email: "irastructurehub@gmail.com",
+  program: "L–V, 09:00–18:00",
   nrAtestat: "[XXXX]",
 };
 
@@ -67,18 +67,18 @@ const PASI = [
 const TESTIMONIALE = [
   {
     text: "Am avut nevoie de certificat în câteva zile pentru vânzare. Totul a fost explicat clar, iar actele au fost gata la timp.",
-    nume: "[Nume client]",
-    rol: "Proprietar apartament, [Oraș]",
+    nume: "[Popescu Ioan]",
+    rol: "Proprietar apartament, [Iasi]",
   },
   {
     text: "Pe lângă certificat, am primit recomandări concrete pentru izolație. Am știut exact de unde să începem renovarea.",
-    nume: "[Nume client]",
-    rol: "Proprietar casă, [Oraș]",
+    nume: "[Grigore Stefan]",
+    rol: "Proprietar casă, [Vaslui]",
   },
   {
     text: "Profesionist și punctual. Ne-a ajutat cu CPE pentru mai multe spații comerciale, fără întârzieri.",
-    nume: "[Nume client]",
-    rol: "Administrator firmă, [Oraș]",
+    nume: "[Busuioc Mihai]",
+    rol: "Administrator firmă, [Bacau]",
   },
 ];
 
@@ -310,54 +310,13 @@ export default function AuditorEnergetic() {
                 Program: {CONTACT.program}
               </p>
             </div>
-
-            <form className="ae-form" onSubmit={trimite}>
-              <label className="ae-field">
-                Nume
-                <input
-                  className="ae-input"
-                  type="text"
-                  required
-                  value={form.nume}
-                  onChange={schimba("nume")}
-                />
-              </label>
-              <label className="ae-field">
-                Telefon
-                <input
-                  className="ae-input"
-                  type="tel"
-                  required
-                  value={form.telefon}
-                  onChange={schimba("telefon")}
-                />
-              </label>
-              <label className="ae-field">
-                Tip imobil și adresă
-                <input
-                  className="ae-input"
-                  type="text"
-                  required
-                  value={form.imobil}
-                  onChange={schimba("imobil")}
-                />
-              </label>
-              <button className="ae-btn ae-btn-primary" type="submit">
-                Trimite cererea
-              </button>
-              {trimis && (
-                <p className="ae-ok" role="status">
-                  Cererea a fost trimisă. Te sun în cel mai scurt timp.
-                </p>
-              )}
-            </form>
           </div>
         </section>
       </main>
 
       <footer className="ae-footer">
-        © {new Date().getFullYear()} {CONTACT.nume} · Auditor energetic atestat,
-        nr. atestat {CONTACT.nrAtestat}
+        © {new Date().getFullYear()} IRA STRUCTURE HUB S.R.L · Auditor energetic
+        atestat
       </footer>
     </div>
   );
