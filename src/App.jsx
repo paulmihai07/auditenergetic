@@ -299,6 +299,88 @@ export default function AuditorEnergetic() {
           </div>
         </section>
 
+                 <section id="articol" className="ae-section ae-section-white">
+          <article className="ae-wrap ae-article">
+            <h2 className="ae-h2">
+              Certificat energetic în Iași, Vaslui și Bacău: ce trebuie să știi
+            </h2>
+            <p>
+              Vrei să vinzi un apartament sau să închiriezi o casă? Unul dintre
+              documentele de care ai nevoie este certificatul energetic. Merită
+              să îl pregătești din timp, înainte de tranzacție.
+            </p>
+
+            <h3>Ce este certificatul energetic?</h3>
+            <p>
+              Certificatul de performanță energetică arată cât de eficientă
+              energetic este o clădire sau un apartament. Îl ajută pe cumpărător
+              sau pe chiriaș să își facă o idee despre consum și costuri.
+            </p>
+
+            <h3>Când este obligatoriu?</h3>
+            <p>Potrivit Legii nr. 372/2005, ai nevoie de el în special la:</p>
+            <ul>
+              <li>vânzarea unei locuințe;</li>
+              <li>închirierea ei, indiferent de durată;</li>
+              <li>recepția unei clădiri noi;</li>
+              <li>o renovare majoră.</li>
+            </ul>
+            <p>
+              Există și excepții, de exemplu clădirile industriale și agricole.
+            </p>
+
+            <h3>Cât este valabil?</h3>
+            <p>
+              Certificatul este valabil 10 ani de la data eliberării. După o
+              renovare majoră care schimbă performanța energetică, poate fi
+              necesar unul nou.
+            </p>
+
+            <h3>Ce riști dacă nu îl ai?</h3>
+            <p>
+              Anunțul de vânzare sau închiriere trebuie să includă indicatorii
+              din certificat, altfel amenda este de 5.000–7.500 de lei. În plus,
+              o vânzare încheiată fără ca cumpărătorul să fi primit certificatul
+              poate fi anulată.
+            </p>
+
+            <h3>Cum obții un certificat energetic?</h3>
+            <ol>
+              <li>Alegi un auditor energetic atestat.</li>
+              <li>Trimiți documentele locuinței (act de proprietate, releveu).</li>
+              <li>Auditorul analizează pereții, ferestrele, încălzirea și apa caldă.</li>
+              <li>Primești certificatul.</li>
+            </ol>
+
+            <h3>Certificat energetic Iași</h3>
+            <p>
+              Ai un apartament de vânzare sau de închiriat în Iași? Cere oferta
+              înainte să publici anunțul, ca să treci datele corecte în el.
+            </p>
+
+            <h3>Certificat energetic Vaslui</h3>
+            <p>
+              Fie că ai un apartament în Vaslui sau o casă în județ, spune
+              localitatea când ceri oferta, pentru a stabili deplasarea.
+            </p>
+
+            <h3>Certificat energetic Bacău</h3>
+            <p>
+              În Bacău se aplică aceleași reguli. Dacă ai deja o dată la notar,
+              menționeaz-o ca să stabilim termenul de predare.
+            </p>
+
+            <h3>Întrebări frecvente</h3>
+            <h4>Cine poate elibera certificatul?</h4>
+            <p>Un auditor energetic atestat.</p>
+            <h4>Pot folosi un certificat vechi?</h4>
+            <p>
+              Da, dacă este încă valabil și locuința nu a suferit modificări
+              majore.
+            </p>
+          </article>
+        </section>
+
         <section id="contact" className="ae-section">
           <div className="ae-wrap ae-contact">
             <div className="ae-contact-info">
